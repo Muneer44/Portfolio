@@ -14,8 +14,8 @@ const MEDIUM_USERNAME = 'm.munr44';
 // ── TYPEWRITER ROLES ───────────────────────────────────────
 // UPDATE: Add/remove roles to match what you do
 const TYPEWRITER_ROLES = [
-  'Security Analyst Level 3',
-  'Detection Engineer',
+  'Security Analyst Level 2',
+  'Security Engineer',
   'Incident Responder',
   'Malware Analyst',
   'Cybersecurity Course Author',
